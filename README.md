@@ -1,10 +1,9 @@
 <div align="center">
 
-# Hi, I'm Thaib Al Pidim 👋
+# Hi, I'm Thaib 👋
 
-### Graphic Designer • Web & UI Developer • AI Creative
+### AI Explorer • Web & UI Developer • Tech Builder
 
-[![Behance](https://img.shields.io/badge/Behance-Thaib%20Graphics-blue?style=for-the-badge&logo=behance)](https://www.behance.net/thaibgraphics)
 [![X](https://img.shields.io/badge/X-@ThaibHere1-black?style=for-the-badge&logo=x)](https://x.com/ThaibHere1)
 [![Email](https://img.shields.io/badge/Email-pidim4004@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:pidim4004@gmail.com)
 
@@ -14,50 +13,46 @@
 
 ### About Me
 
-I'm a remote graphic designer based in Mymensingh, Bangladesh with 5+ years of experience.
+Building things with AI, web technologies, and modern tools.
 
-- High-CTR **YouTube thumbnails** & social media graphics
-- eSports / Gaming visuals (Fortnite, Valorant, and more)
-- Branding & packaging design
+- AI-powered workflows (image generation, video, creative tools)
 - Web & UI development (React, Vite, modern frontends)
-- AI-powered image generation, editing & creative workflows
+- Exploring generative AI, prompt engineering, and creative tech
+- Interested in hackathons, open-source, and shipping side projects
 
-I love turning ideas into clean, high-impact visuals and functional web experiences.
+Always learning and building in public.
 
 ---
 
-### Skills
-
-**Design**  
-Photoshop • Thumbnail Design • Social Media Graphics • Branding • eSports Graphics
+### Tech Stack
 
 **Development**  
-HTML • CSS • JavaScript • React • Vite • UI/UX
+HTML • CSS • JavaScript • React • Vite • TypeScript
 
-**AI & Creative**  
-AI Image Generation • AI Video • Prompt Engineering • Photo Restoration
+**AI & Creative Tech**  
+Generative AI • Prompt Engineering • AI Image/Video Tools • Automation
+
+**Tools**  
+Git • GitHub • Modern Frontend Stack
 
 ---
 
 ### Current Focus
 
-- Building modern web projects & portfolios
-- Exploring AI tools for design and content creation
-- Open to freelance & remote full-time opportunities
+- Building AI-related projects and web experiences
+- Experimenting with generative tools and workflows
+- Open to collaborations, hackathons, and interesting tech projects
 
 ---
 
-### Featured Work
+### Featured
 
-- [Studio Visor Website](https://github.com/thaib007/studio-visor-website) — Vite + React project
-- Portfolio: [Behance](https://www.behance.net/thaibgraphics)
+- [Studio Visor Website](https://github.com/thaib007/studio-visor-website) — Vite + React
 
 ---
 
 <div align="center">
 
-**Available for Freelance & Remote Work**
-
-Feel free to reach out — let's create something great together.
+**Building in public • Open to new ideas & collabs**
 
 </div>
